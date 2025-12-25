@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="f1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="30" flood-color="#e9e7e4" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+  <rect x="18" y="18" rx="28" ry="28" width="1364" height="564" fill="#fafcfd" stroke="#ffd6c9" stroke-width="3" filter="url(#f1)"/>
+  <rect x="52" y="52" rx="20" ry="20" width="1260" height="460" fill="#ffffff" opacity="0.95"/>
+  <!-- subtle corner accent -->
+  <g fill="#ffbfa6" opacity="0.18">
+    <circle cx="1260" cy="80" r="80"/>
+  </g>
+</svg>
